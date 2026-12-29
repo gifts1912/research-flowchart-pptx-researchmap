@@ -1,5 +1,9 @@
 # ResearchMap
 
+## 0.1.2
+
+Open the plugin from a new right sidebar tab in DeepSeek Harness. Fix the blocked desktop panel and link the practice files. Switch between English and Chinese in the local workspace.
+
 ## 0.1.1
 
 Research Flowchart & PPTX: Turn a research outline into an editable PowerPoint diagram or SVG with 3 layouts. Check missing links and revisit nodes after edits. Runs locally.

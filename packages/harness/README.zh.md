@@ -18,9 +18,9 @@
 在 DeepSeek Harness 中选择与使用环境对应的一条命令，安装后重启。打开本地工作区，输入 `/researchmap`，点击「体验示例」。也可用 Node.js 24 或更高版本启动独立页面。
 
 ```sh
-dsh plugin --profile web add dsh-research-flowchart-pptx-researchmap@0.1.1
-dsh plugin --profile desktop add dsh-research-flowchart-pptx-researchmap@0.1.1
-npx -y research-flowchart-pptx-researchmap-mcp@0.1.1 serve --open
+dsh plugin --profile web add dsh-research-flowchart-pptx-researchmap@0.1.2
+dsh plugin --profile desktop add dsh-research-flowchart-pptx-researchmap@0.1.2
+npx -y research-flowchart-pptx-researchmap-mcp@0.1.2 serve --open
 ```
 
 首次安装需要联网。本机保留项目和版本文件。使用模型前确认宿主的数据发送设置。提交前逐项复核，保留未确认项。反馈时使用虚构数据，避免上传含个人信息的原件。
