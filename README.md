@@ -6,6 +6,16 @@ Research Flowchart & PPTX: Turn a research outline into an editable PowerPoint d
 
 ![Research Flowchart & PPTX · ResearchMap — local example with English captions](https://www.zhiyuanv.com/gifs/demo-researchmap-en.gif)
 
+## Try it in DeepSeek Harness
+
+The example has four nodes and four proposed links. Decide which tasks are parallel.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-researchmap-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=researchmap) · [Grant applications](https://www.zhiyuanv.com/en/deepseek-harness-funding-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=researchmap) · [Practice files](https://www.zhiyuanv.com/assets/harness/researchmap-example.zip)
+
+示例包含 4 个节点、4 条待核关系。逐条判断箭头表示先后还是并行。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-researchmap-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=researchmap) · [科研项目申报](https://www.zhiyuanv.com/deepseek-harness-funding-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=researchmap) · [练习包](https://www.zhiyuanv.com/assets/harness/researchmap-example.zip)
+
 ## Install
 
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
