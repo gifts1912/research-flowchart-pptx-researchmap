@@ -1,0 +1,20 @@
+{
+  "name": "researchmap",
+  "version": "0.1.1",
+  "description": "Research Flowchart & PPTX: Turn a research outline into an editable PowerPoint diagram or SVG with 3 layouts. Check missing links and revisit nodes after edits. Runs locally.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/researchmap.html",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "repository": "https://github.com/gifts1912/research-flowchart-pptx-researchmap",
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Research Flowchart & PPTX · ResearchMap",
+    "shortDescription": "Research Flowchart & PPTX: Turn a research outline into an editable PowerPoint diagram or SVG with 3 layouts. Check missing links and revisit nodes after edits. Runs locally.",
+    "category": "Productivity",
+    "developerName": "Zhiyuan Vision"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zhiyuanv/researchmap",
+  "title": "Research Flowchart & PPTX · ResearchMap",
+  "description": "Research Flowchart & PPTX — Map research outlines",
+  "version": "0.1.1",
+  "websiteUrl": "https://zhiyuanv.com/researchmap.html",
+  "repository": {
+    "url": "https://github.com/gifts1912/research-flowchart-pptx-researchmap",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/gifts1912/research-flowchart-pptx-researchmap/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "research-flowchart-pptx-researchmap-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
