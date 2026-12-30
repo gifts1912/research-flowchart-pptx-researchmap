@@ -180,3 +180,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费预览。显示全图缩略预览、3 种排版和关系缺口数，第一条研究分支可放大查看原文。Pro 可查看全部节点原文、全图高清细节，或导出可编辑 PPTX、SVG。 **¥39.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+Preview the diagram and one branch free. Pro includes the full diagram, PPTX and SVG. **CNY 39.9/year** for ResearchMap only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
