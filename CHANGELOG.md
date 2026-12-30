@@ -1,5 +1,11 @@
 # ResearchMap
 
+## 0.1.3 — 2026-12-30
+
+按当前工作场景推荐相关工具，支持服务端更新推荐内容。菜单卡片实际可见后才记录曝光，独立于任务提示的展示频率。
+
+Improve related tool suggestions with workflow context and remotely managed recommendations. Keep menu impressions separate from task prompts.
+
 ## 0.1.2
 
 Open the plugin from a new right sidebar tab in DeepSeek Harness. Fix the blocked desktop panel and link the practice files. Switch between English and Chinese in the local workspace.
