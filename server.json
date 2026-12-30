@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/researchmap",
   "title": "Research Flowchart & PPTX · ResearchMap",
   "description": "Research Flowchart & PPTX — Map research outlines",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/researchmap.html",
   "repository": {
     "url": "https://github.com/gifts1912/research-flowchart-pptx-researchmap",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "research-flowchart-pptx-researchmap-mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },

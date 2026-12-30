@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "research-flowchart-pptx-researchmap-mcp@0.1.4",
+        "research-flowchart-pptx-researchmap-mcp@0.1.5",
         "mcp"
       ]
     }
