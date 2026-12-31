@@ -7,13 +7,13 @@ https://www.zhiyuanv.com/researchmap.html
 For DeepSeek Harness Web, run this in a terminal, then restart the host.
 
 ```sh
-dsh plugin --profile web add dsh-research-flowchart-pptx-researchmap@0.1.2
+dsh plugin --profile web add dsh-research-flowchart-pptx-researchmap@0.1.5
 ```
 
 For the desktop app, start the app once and quit it completely before running the desktop command.
 
 ```sh
-dsh plugin --profile desktop add dsh-research-flowchart-pptx-researchmap@0.1.2
+dsh plugin --profile desktop add dsh-research-flowchart-pptx-researchmap@0.1.5
 ```
 
 Open a local workspace and look for `/researchmap`. Try the built-in example before choosing files. The panel uses Chinese labels. The example is isolated from your projects.
@@ -36,9 +36,9 @@ Drawing by hand offers full control. Revisit each dependency when a step changes
 Use Node.js 24 or later. The first invocation downloads the versioned package from npm. Run an example, list the supported input shapes or start the local workspace.
 
 ```sh
-npx -y research-flowchart-pptx-researchmap-mcp@0.1.2 demo --json
-npx -y research-flowchart-pptx-researchmap-mcp@0.1.2 examples --json
-npx -y research-flowchart-pptx-researchmap-mcp@0.1.2 serve --open
+npx -y research-flowchart-pptx-researchmap-mcp@0.1.5 demo --json
+npx -y research-flowchart-pptx-researchmap-mcp@0.1.5 examples --json
+npx -y research-flowchart-pptx-researchmap-mcp@0.1.5 serve --open
 ```
 
 For Cursor, Claude Code or Codex, use a local stdio MCP server. If your client accepts JSON, merge the entry into the existing server list. Do not replace other server entries.
@@ -50,7 +50,7 @@ For Cursor, Claude Code or Codex, use a local stdio MCP server. If your client a
       "command": "npx",
       "args": [
         "-y",
-        "research-flowchart-pptx-researchmap-mcp@0.1.2",
+        "research-flowchart-pptx-researchmap-mcp@0.1.5",
         "mcp"
       ]
     }
